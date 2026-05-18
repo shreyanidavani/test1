@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>Sharanya & Jagadish | Wedding Celebrations 2026</title>
+  <meta name="description" content="Join us as Sharanya & Jagadish celebrate their union. Mehendi on May 12, Wedding & Reception on May 14, 2026.">
+  <meta property="og:title" content="Sharanya & Jagadish — Wedding 2026">
+  <meta property="og:description" content="Sharanya & Jagadish are getting married! Join us on May 12-14, 2026 🌸💍🦚">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0A0000">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=Cinzel+Decorative:wght@400;700&family=Noto+Serif+Devanagari:wght@400;700&family=Aneka+Kannada:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --gold: #D4AF37; --gold-light: #F5D060; --gold-dark: #A0822A;
+      --saffron: #FF6B00; --saffron-light: #FFB347; --crimson: #8B0000;
+      --green: #4A6741; --cream: #FFF8F0; --peach: #F5CBA7; --dark: #0A0000;
+      --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out-circ: cubic-bezier(0.85, 0, 0.15, 1);
+      --ease-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Cormorant Garamond', serif; background: var(--dark); color: var(--cream); overflow-x: hidden; width: 100%; -webkit-tap-highlight-color: transparent; overscroll-behavior-y: none; }
+
+    /* Kannada Font Class */
+    body.lang-kn { font-family: 'Aneka Kannada', 'Cormorant Garamond', sans-serif; }
+    body.lang-kn .hero-names, body.lang-kn .section-heading, body.lang-kn .rsvp-heading, body.lang-kn .tap-text, body.lang-kn h4 { font-family: 'Aneka Kannada', sans-serif; font-weight: 700; }
+    body.lang-kn .hero-amp { font-family: 'Aneka Kannada', sans-serif; font-style: normal; }
+
+    /* SCROLL PROGRESS */
+    #scrollProgress { position: fixed; top: 0; left: 0; height: 3px; width: 0%; background: linear-gradient(90deg, var(--gold), var(--saffron), var(--gold-light), var(--gold)); background-size: 300% 100%; animation: shimmerProgress 3s ease infinite; z-index: 10000; box-shadow: 0 0 8px var(--gold), 0 0 20px rgba(212, 175, 55, 0.3); will-change: width; }
+    @keyframes shimmerProgress { 0% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } 100% { background-position: 0% 50%; } }
+
+    /* CUSTOM CURSOR */
+    .cursor-ring { width: 20px; height: 20px; border: 2px solid var(--gold); border-radius: 50%; position: fixed; pointer-events: none; z-index: 99999; transform: translate(-50%, -50%); transition: width .25s var(--ease-out-expo), height .25s var(--ease-out-expo), background .25s, border-color .25s; will-change: width, height, transform; }
+    .cursor-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; position: fixed; pointer-events: none; z-index: 99999; transform: translate(-50%, -50%); will-change: transform; }
+    .cursor-ring.hover { width: 50px; height: 50px; background: rgba(212, 175, 55, .15); border-color: var(--gold-light); }
+    @media (pointer: coarse), (max-width: 768px) { .cursor-ring, .cursor-dot { display: none !important; } body { cursor: auto; } }
+
+    /* LANGUAGE SWITCHER BUTTON */
+    .lang-switcher-btn { position: fixed; top: 1.5rem; right: 2rem; z-index: 10001; background: rgba(10, 0, 0, 0.7); border: 1px solid rgba(212, 175, 55, 0.5); color: var(--gold); padding: 0.5rem 1rem; border-radius: 50px; font-family: 'Cormorant Garamond', serif; font-size: 1rem; font-weight: 600; cursor: pointer; display: flex; align-items: center; gap: 0.5rem; backdrop-filter: blur(10px); transition: all 0.3s var(--ease-spring); opacity: 0; transform: translateY(-20px); }
+    .lang-switcher-btn.visible { opacity: 1; transform: translateY(0); }
+    .lang-switcher-btn:hover { background: rgba(212, 175, 55, 0.15); border-color: var(--gold-light); transform: scale(1.05); }
+    @media (max-width: 768px) { .lang-switcher-btn { top: 1rem; right: 1rem; padding: 0.4rem 0.8rem; font-size: 0.85rem; } }
+
+    /* LOADER */
+    #loader { position: fixed; inset: 0; background: var(--dark); z-index: 9999999; display: flex; flex-direction: column; align-items: center; justify-content: center; transition: opacity 1.2s var(--ease-in-out-circ), visibility 1.2s; }
+    #loader.hidden { opacity: 0; visibility: hidden; pointer-events: none; }
+    .loader-mandala-ring { position: absolute; inset: 0; border-radius: 50%; border: 1px solid rgba(212, 175, 55, .15); }
+    .loader-mandala-ring:nth-child(1) { animation: mandalaSpin 20s linear infinite; }
+    .loader-mandala-ring:nth-child(2) { inset: 20px; border-color: rgba(212, 175, 55, .12); animation: mandalaSpin 15s linear infinite reverse; }
+    @keyframes mandalaSpin { to { transform: rotate(360deg); } }
+
+    /* IMMERSIVE 3D GOLDEN DOORS */
+    #doorOverlay { position: fixed; inset: 0; z-index: 999999; display: flex; perspective: 2000px; background: var(--dark); overflow: hidden; transition: background 2s var(--ease-out-expo), visibility 2.5s; }
+    .door-scene { position: absolute; inset: 0; display: flex; width: 100%; height: 100%; transition: transform 2.5s var(--ease-in-out-circ), opacity 2s var(--ease-in-out-circ); will-change: transform, opacity; transform-style: preserve-3d; }
+    #doorOverlay.opening { background: transparent; pointer-events: none; }
+    #doorOverlay.opening .door-scene { transform: scale(1.8) translateZ(300px); opacity: 0; }
+    .door-wrapper { width: 50%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform 2.2s var(--ease-in-out-circ); will-change: transform; }
+    .door-left { transform-origin: left center; }
+    .door-right { transform-origin: right center; }
+    #doorOverlay.opening .door-left { transform: rotateY(-105deg); }
+    #doorOverlay.opening .door-right { transform: rotateY(105deg); }
+    
+    .door-panel { position: absolute; inset: 0; background: linear-gradient(135deg, #2A0800 0%, #0F0200 100%); border: 10px solid var(--gold-dark); box-shadow: inset 0 0 60px rgba(0, 0, 0, 0.9), inset 0 0 10px rgba(212,175,55,0.2); display: flex; flex-direction: column; align-items: center; justify-content: space-evenly; overflow: hidden; }
+    .door-left .door-panel { border-right: 5px solid var(--gold-light); }
+    .door-right .door-panel { border-left: 5px solid var(--gold-light); }
+    .hanging-bell-container { position: absolute; top: 0; width: 2px; height: 35%; background: linear-gradient(to bottom, var(--gold-dark), var(--gold-light)); box-shadow: 0 0 5px rgba(0,0,0,0.8); z-index: 5; transform-origin: top center; }
+    .door-left .hanging-bell-container { left: 30%; animation: bellSwing 4.5s ease-in-out infinite alternate; }
+    .door-right .hanging-bell-container { right: 30%; animation: bellSwing 4s ease-in-out infinite alternate-reverse; }
+    .bell { position: absolute; bottom: -25px; left: -14px; font-size: 1.8rem; filter: drop-shadow(0 10px 10px rgba(0,0,0,0.8)); }
+    @keyframes bellSwing { 0% { transform: rotate(-6deg); } 100% { transform: rotate(6deg); } }
+
+    .door-pattern { position: absolute; inset: 20px; border: 2px solid rgba(212, 175, 55, 0.3); background-image: radial-gradient(circle at center, rgba(212, 175, 55, 0.08) 0%, transparent 50%), repeating-linear-gradient(45deg, rgba(212, 175, 55, 0.03) 0px, rgba(212, 175, 55, 0.03) 2px, transparent 2px, transparent 12px); pointer-events: none; }
+    .door-square { width: 55%; height: 22%; border: 3px solid var(--gold-dark); background: rgba(0, 0, 0, 0.4); box-shadow: inset 0 0 30px rgba(0,0,0,0.9), 0 10px 20px rgba(0,0,0,0.7); position: relative; display: flex; align-items: center; justify-content: center; }
+    .door-square::after { content: '🪷'; color: var(--gold); font-size: clamp(2rem, 5vw, 3.5rem); opacity: 0.5; filter: sepia(1) hue-rotate(10deg) saturate(200%); }
+    .door-handle { position: absolute; top: 50%; transform: translateY(-50%); width: 25px; height: 140px; background: linear-gradient(to right, #8A621A, var(--gold-light), #8A621A); border-radius: 12px; box-shadow: 8px 8px 20px rgba(0,0,0,0.9), inset 2px 2px 5px rgba(255,255,255,0.5); }
+    .door-left .door-handle { right: 20px; }
+    .door-right .door-handle { left: 20px; }
+
+    /* The Center Lock / Tap Button (Replaced Ganesha with OM) */
+    .door-lock-container { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); z-index: 10; display: flex; flex-direction: column; align-items: center; transition: opacity 0.6s var(--ease-out-expo), transform 0.6s var(--ease-out-expo); will-change: transform, opacity; }
+    #doorOverlay.opening .door-lock-container { opacity: 0; transform: translate(-50%, -50%) scale(1.5) rotate(90deg); }
+    .door-lock-circle { width: clamp(130px, 28vw, 180px); height: clamp(130px, 28vw, 180px); background: radial-gradient(circle, #1A0500 0%, #0A0000 100%); border: 4px solid var(--gold); border-radius: 50%; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 0 50px rgba(212, 175, 55, 0.5), inset 0 0 20px rgba(212, 175, 55, 0.4); cursor: pointer; position: relative; transition: transform 0.3s var(--ease-spring), box-shadow 0.3s; }
+    .door-lock-circle:hover { transform: scale(1.05); box-shadow: 0 0 70px rgba(212, 175, 55, 0.8), inset 0 0 30px rgba(212, 175, 55, 0.6); }
+    .door-lock-circle::before { content: ''; position: absolute; inset: -12px; border: 2px dashed rgba(212, 175, 55, 0.6); border-radius: 50%; animation: spinLock 25s linear infinite; pointer-events: none; }
+    
+    /* Elegant Om Motif */
+    .lock-motif { font-size: clamp(4rem, 10vw, 6rem); color: var(--gold-light); font-family: 'Noto Serif Devanagari', serif; text-shadow: 0 4px 15px rgba(0,0,0,0.9), 0 0 20px rgba(212,175,55,0.6); transition: transform 0.3s var(--ease-spring); }
+    .door-lock-circle:hover .lock-motif { transform: scale(1.1); }
+
+    .tap-text-wrapper { margin-top: 1.5rem; position: relative; }
+    .tap-text { font-family: 'Cinzel Decorative', cursive; color: var(--gold-light); font-size: clamp(0.8rem, 2vw, 1.1rem); letter-spacing: 0.2em; text-transform: uppercase; text-shadow: 0 2px 10px rgba(212,175,55,0.8), 0 4px 4px rgba(0,0,0,0.8); animation: breatheText 2s ease-in-out infinite alternate; }
+    @keyframes breatheText { 0% { transform: translateY(0) scale(1); opacity: 0.8; } 100% { transform: translateY(-4px) scale(1.05); opacity: 1; text-shadow: 0 5px 15px rgba(212,175,55,1); } }
+
+    /* SPARKLE & CONFETTI */
+    .sparkle { position: fixed; width: 4px; height: 4px; background: var(--gold-light); border-radius: 50%; pointer-events: none; z-index: 99998; animation: sparkleBurst .6s ease forwards; }
+    @keyframes sparkleBurst { 0% { transform: translate(0, 0) scale(1); opacity: 1; } 100% { transform: translate(var(--sx), var(--sy)) scale(0); opacity: 0; } }
+    .confetti-piece { position: fixed; top: -20px; pointer-events: none; z-index: 10001; animation: confettiFall var(--dur) ease-in forwards; animation-delay: var(--delay); opacity: 0; }
+    @keyframes confettiFall { 0% { transform: translateY(0) rotate(0deg); opacity: 1; } 100% { transform: translateY(110vh) rotate(var(--rot)); opacity: 0; } }
+
+    /* FLOATING PETALS */
+    .petals-canvas { position: fixed; inset: 0; pointer-events: none; z-index: 100; overflow: hidden; }
+    .petal-item { position: absolute; animation: floatPetal linear infinite; pointer-events: none; }
+    @keyframes floatPetal { 0% { transform: translateY(-30px) translateX(0) rotate(0deg); opacity: .7; } 50% { transform: translateY(52vh) translateX(30px) rotate(180deg); opacity: .5; } 100% { transform: translateY(105vh) translateX(0px) rotate(360deg); opacity: 0; } }
+
+    /* MENU BAR */
+    .menu-bar { position: fixed; top: 0; left: 0; right: 0; z-index: 900; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; transition: background 0.4s, backdrop-filter 0.4s, transform 0.6s var(--ease-out-expo); transform: translateY(-100%); }
+    .menu-bar.visible { transform: translateY(0); }
+    .menu-bar.scrolled { background: rgba(10, 0, 0, .88); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(212, 175, 55, .15); }
+    .menu-logo { display: flex; align-items: center; }
+    .menu-ganesha { height: 40px; width: auto; filter: drop-shadow(0 2px 5px rgba(212, 175, 55, 0.5)); transition: transform 0.3s var(--ease-spring); }
+    .menu-ganesha:hover { transform: scale(1.15); }
+    .menu-links { display: flex; gap: clamp(.8rem, 3vw, 2rem); list-style: none; padding-right: 5rem; }
+    .menu-links a { color: var(--peach); text-decoration: none; font-size: clamp(.65rem, 2vw, .8rem); letter-spacing: .15em; text-transform: uppercase; transition: color .3s; position: relative; }
+    .menu-links a::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 1px; background: var(--gold); transition: width .3s var(--ease-out-expo); }
+    .menu-links a:hover { color: var(--gold); }
+    .menu-links a:hover::after { width: 100%; }
+    @media (max-width:850px) { .menu-links { display: none; } .menu-bar { justify-content: flex-start; } }
+
+    /* NAV DOTS */
+    .nav-dots { position: fixed; right: 1.5rem; top: 50%; transform: translateY(-50%) translateX(100px); z-index: 1000; display: flex; flex-direction: column; gap: 1rem; transition: transform 0.8s var(--ease-out-expo); }
+    .nav-dots.visible { transform: translateY(-50%) translateX(0); }
+    .nav-dot { width: 10px; height: 10px; border: 2px solid var(--gold); border-radius: 50%; cursor: pointer; transition: all .3s var(--ease-spring); position: relative; }
+    .nav-dot::after { content: attr(data-label); position: absolute; right: 1.5rem; top: 50%; transform: translateY(-50%); white-space: nowrap; font-size: .7rem; color: var(--gold); opacity: 0; transition: opacity .3s; font-family: 'Cormorant Garamond', serif; letter-spacing: .1em; }
+    .nav-dot:hover::after, .nav-dot.active::after { opacity: 1; }
+    .nav-dot.active, .nav-dot:hover { background: var(--gold); transform: scale(1.4); }
+    @media (max-width:600px) { .nav-dots { right: .5rem; } .nav-dot::after { display: none; } }
+
+    /* SECTIONS */
+    .section { min-height: 100vh; position: relative; overflow: hidden; }
+    .section-inner { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; padding: clamp(4rem, 8vw, 6rem) clamp(1rem, 5vw, 2rem) clamp(7rem, 12vh, 9rem); text-align: center; }
+
+    /* HERO */
+    #hero { background: radial-gradient(ellipse at 50% 30%, #3D0A00 0%, #1A0500 50%, #0A0000 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+    .hero-content-wrapper { position: relative; z-index: 2; text-align: center; padding: 5rem 1.5rem 2rem; will-change: transform; }
+    .mandala-bg { position: absolute; width: min(900px, 150vw); height: min(900px, 150vw); left: 50%; top: 50%; transform: translate(-50%, -50%); opacity: .05; pointer-events: none; will-change: transform; }
+    .hero-border { position: absolute; inset: 1rem; border: 1px solid rgba(212, 175, 55, .3); pointer-events: none; }
+    .hero-border::before { content: ''; position: absolute; inset: 8px; border: 1px solid rgba(212, 175, 55, .15); }
+    .hero-corner { position: absolute; width: 60px; height: 60px; border-color: var(--gold); border-style: solid; opacity: .7; }
+    .hero-corner.tl { top: 1rem; left: 1rem; border-width: 2px 0 0 2px; } .hero-corner.tr { top: 1rem; right: 1rem; border-width: 2px 2px 0 0; } .hero-corner.bl { bottom: 1rem; left: 1rem; border-width: 0 0 2px 2px; } .hero-corner.br { bottom: 1rem; right: 1rem; border-width: 0 2px 2px 0; }
+    @media (max-width:480px) { .hero-corner { width: 35px; height: 35px; } }
+    .hero-ganesha { width: clamp(70px, 15vw, 100px); margin-bottom: 1rem; filter: drop-shadow(0 0 20px rgba(212, 175, 55, 0.8)); }
+    .hero-shubh { font-family: 'Noto Serif Devanagari', serif; color: var(--gold); font-size: clamp(1rem, 3vw, 1.4rem); letter-spacing: .2em; margin-bottom: .5rem; }
+    .hero-invite { font-size: clamp(.9rem, 2.5vw, 1.1rem); color: var(--peach); letter-spacing: .2em; text-transform: uppercase; margin-bottom: 1rem; }
+    .hero-names { font-family: 'Cinzel Decorative', cursive; font-size: clamp(2rem, 7vw, 5rem); background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--saffron), var(--gold-light)); background-size: 200% 200%; -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; animation: goldShimmer 4s ease infinite; line-height: 1.1; padding: 0.1em 0; }
+    .hero-amp { display: block; font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.5rem, 4vw, 3rem); color: var(--saffron-light); -webkit-text-fill-color: var(--saffron-light); background: none; margin: .2em 0; }
+    .hero-year { font-family: 'Cormorant Garamond', serif; font-size: clamp(.9rem, 2.5vw, 1.2rem); color: var(--gold); letter-spacing: .5em; margin-top: 1.5rem; opacity: .8; }
+    .hero-events { display: flex; gap: clamp(.8rem, 3vw, 2rem); margin-top: 2rem; flex-wrap: wrap; justify-content: center; }
+    .hero-event-pill { padding: .5rem 1.2rem; border: 1px solid rgba(212, 175, 55, .4); border-radius: 50px; font-size: clamp(.7rem, 2vw, .85rem); color: var(--gold); letter-spacing: .15em; text-transform: uppercase; cursor: pointer; transition: all .3s var(--ease-out-expo); background: rgba(212, 175, 55, .05); }
+    .hero-event-pill:hover { background: rgba(212, 175, 55, .15); border-color: var(--gold); transform: translateY(-5px); box-shadow: 0 8px 25px rgba(212, 175, 55, .2); }
+    .scroll-hint { position: absolute; bottom: 2rem; left: 50%; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: .5rem; color: rgba(212, 175, 55, .6); font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; animation: scrollBounce 2s ease-in-out infinite; }
+    @keyframes scrollBounce { 0%, 100% { transform: translateX(-50%) translateY(0) } 50% { transform: translateX(-50%) translateY(10px) } }
+
+    /* ORNAMENT */
+    .ornament { display: flex; align-items: center; gap: 1rem; justify-content: center; margin: 1.5rem auto; width: fit-content; }
+    .ornament-line { width: clamp(40px, 12vw, 80px); height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); transform: scaleX(0); transition: transform 1.2s var(--ease-out-expo); }
+    .ornament.visible .ornament-line { transform: scaleX(1); }
+    .ornament-diamond { width: 8px; height: 8px; background: var(--gold); transform: rotate(0deg) scale(0); transition: transform 1s var(--ease-spring); transition-delay: .2s; }
+    .ornament.visible .ornament-diamond { transform: rotate(45deg) scale(1); }
+
+    /* UI COMPONENTS */
+    .section-badge { display: inline-flex; align-items: center; gap: .8rem; padding: .4rem 1.5rem; border: 1px solid rgba(139, 70, 0, .3); border-radius: 50px; font-size: clamp(.65rem, 2vw, .8rem); letter-spacing: .3em; text-transform: uppercase; color: var(--saffron); margin-bottom: 1rem; background: rgba(255, 255, 255, .3); backdrop-filter: blur(4px); }
+    .section-heading { font-family: 'Cinzel Decorative', cursive; font-size: clamp(1.4rem, 5vw, 3.5rem); line-height: 1.2; margin-bottom: .5rem; }
+    .section-name { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(2.5rem, 8vw, 5rem); font-weight: 300; line-height: 1; }
+    .detail-card { background: rgba(255, 255, 255, .65); border: 1px solid rgba(212, 175, 55, .3); border-radius: 16px; padding: clamp(1.5rem, 4vw, 2.5rem) clamp(2rem, 5vw, 3.5rem); margin-top: 2rem; width: min(500px, 92vw); box-shadow: 0 10px 30px rgba(0, 0, 0, .15); position: relative; overflow: hidden; transition: transform .4s var(--ease-out-expo), box-shadow .4s var(--ease-out-expo); }
+    @supports (backdrop-filter:blur(12px)) { @media (min-width:769px) { .detail-card { backdrop-filter: blur(12px); background: rgba(255, 255, 255, .55); } } }
+    .detail-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, transparent, var(--saffron), var(--gold), var(--saffron), transparent); }
+    .detail-row { display: flex; align-items: center; gap: 1rem; padding: .8rem 0; border-bottom: 1px solid rgba(139, 70, 0, .1); position: relative; z-index: 3; }
+    .detail-row:last-child { border-bottom: none; }
+    .detail-icon { font-size: 1.3rem; flex-shrink: 0; }
+    .detail-text { text-align: left; }
+    .detail-label { font-size: clamp(.65rem, 2vw, .75rem); text-transform: uppercase; letter-spacing: .2em; color: var(--saffron); font-weight: 600; }
+    .detail-value { font-size: clamp(.95rem, 2.5vw, 1.1rem); color: #3D1A00; font-weight: 600; font-family: 'Cormorant Garamond', serif; }
+    .date-display { display: flex; align-items: baseline; justify-content: center; gap: .5rem; margin: 1.5rem 0; }
+    .date-big { font-family: 'Cinzel Decorative', cursive; font-size: clamp(4rem, 15vw, 8rem); line-height: 1; color: var(--saffron); text-shadow: 0 4px 20px rgba(255, 107, 0, .3); }
+    .date-side { display: flex; flex-direction: column; align-items: flex-start; }
+    .date-month { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.2rem, 4vw, 2rem); font-style: italic; color: #5C2000; }
+    .date-year { font-size: clamp(.9rem, 2.5vw, 1.2rem); color: #8B5E3C; letter-spacing: .2em; }
+    @media (max-width:480px) { .date-display { flex-direction: column; align-items: center } .date-side { align-items: center } }
+    .map-placeholder { margin-top: 1rem; display: inline-flex; align-items: center; gap: .5rem; padding: .6rem 1.5rem; border: 1px solid rgba(212, 175, 55, .3); border-radius: 50px; color: var(--gold); font-size: .8rem; letter-spacing: .1em; text-decoration: none; transition: all .4s var(--ease-out-expo); cursor: pointer; background: rgba(212, 175, 55, .08); position: relative; z-index: 10; white-space: nowrap; }
+    .map-placeholder:hover { background: rgba(212, 175, 55, .18); transform: translateY(-3px); box-shadow: 0 5px 15px rgba(212, 175, 55, .2); }
+
+    /* SECTIONS SPECIFICS */
+    #mehendi { background: linear-gradient(160deg, #FFF0E0 0%, #FCE8D0 30%, #F5DDB8 60%, #EDD0A0 100%); color: #3D1A00; }
+    .mehendi-bg-pattern { position: absolute; inset: 0; background-image: radial-gradient(circle at 10% 20%, rgba(139, 70, 0, .07) 0%, transparent 50%), radial-gradient(circle at 90% 80%, rgba(139, 70, 0, .07) 0%, transparent 50%); pointer-events: none; }
+    .mehendi-icon { font-size: clamp(3rem, 8vw, 5rem); margin-bottom: 1rem; animation: gentleFloat 3s ease-in-out infinite; }
+    @keyframes gentleFloat { 0%, 100% { transform: translateY(0) } 50% { transform: translateY(-12px) } }
+    .mehendi .section-heading { color: #5C2000; }
+    .mehendi-name-color { color: #C0580B; text-shadow: 0 2px 20px rgba(192, 88, 11, .3); }
+    #wedding { background: linear-gradient(160deg, #1A0000 0%, #3D0000 40%, #2D0005 100%); color: var(--cream); }
+    .wedding-bg-pattern { position: absolute; inset: 0; background-image: radial-gradient(circle at 20% 50%, rgba(212, 175, 55, .05) 0%, transparent 60%), radial-gradient(circle at 80% 30%, rgba(139, 0, 0, .2) 0%, transparent 50%); pointer-events: none; }
+    .wedding-arch { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: min(500px, 90vw); height: 60%; border: 1px solid rgba(212, 175, 55, .2); border-bottom: none; border-radius: 50% 50% 0 0 / 30% 30% 0 0; pointer-events: none; }
+    .wedding-arch::before { content: ''; position: absolute; inset: 15px; border: 1px solid rgba(212, 175, 55, .1); border-bottom: none; border-radius: 50% 50% 0 0 / 30% 30% 0 0; }
+    .wedding .section-heading { color: var(--gold); }
+    .wedding-name-color { color: var(--gold-light); text-shadow: 0 2px 30px rgba(212, 175, 55, .4); }
+    .wedding .detail-card { background: rgba(255, 255, 255, .05); border-color: rgba(212, 175, 55, .3); box-shadow: 0 10px 40px rgba(0, 0, 0, .3), inset 0 1px 0 rgba(212, 175, 55, .2); }
+    .wedding .detail-card::before { background: linear-gradient(90deg, transparent, var(--gold), var(--crimson-light), var(--gold), transparent); }
+    .wedding .detail-label { color: var(--gold); }
+    .wedding .detail-value { color: var(--cream); }
+    .wedding .date-big { color: var(--gold); text-shadow: 0 4px 30px rgba(212, 175, 55, .5); }
+    .wedding .date-month { color: var(--saffron-light); }
+    .wedding .date-year { color: rgba(245, 208, 96, .6); }
+    .wedding .ornament-line { background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+    .wedding .ornament-diamond { background: var(--gold); }
+    .wedding .section-badge { border-color: rgba(212, 175, 55, .3); color: var(--gold); background: rgba(212, 175, 55, .08); }
+    #reception { background: linear-gradient(160deg, #F5F5E8 0%, #EEF0DC 40%, #E8EDD8 100%); color: #2A3A20; }
+    .reception-bg-pattern { position: absolute; inset: 0; background-image: radial-gradient(circle at 15% 30%, rgba(74, 103, 65, .08) 0%, transparent 50%), radial-gradient(circle at 85% 70%, rgba(212, 175, 55, .06) 0%, transparent 50%); pointer-events: none; }
+    .reception-arch { position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: min(480px, 88vw); height: 55%; background: linear-gradient(160deg, #4A6741 0%, #3A5230 100%); border-radius: 50% 50% 0 0 / 30% 30% 0 0; pointer-events: none; z-index: 0; }
+    .reception-arch::before { content: ''; position: absolute; inset: -1px; background: linear-gradient(160deg, rgba(212, 175, 55, .3), transparent); border-radius: inherit; }
+    .reception .section-inner { z-index: 2; }
+    .reception .section-heading { color: #FFFFFF; }
+    .reception-name-color { color: #FFFFFF; text-shadow: 0 2px 20px rgba(255, 255, 255, .3); }
+    .reception .section-badge { border-color: rgba(255, 255, 255, .3); color: rgba(255, 255, 255, .8); background: rgba(255, 255, 255, .1); }
+    .reception .ornament-line { background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .5), transparent); }
+    .reception .ornament-diamond { background: white; }
+    .reception .detail-card { background: rgba(255, 255, 255, .85); border-color: rgba(74, 103, 65, .3); box-shadow: 0 10px 40px rgba(74, 103, 65, .15); color: #2A3A20; }
+    .reception .detail-card::before { background: linear-gradient(90deg, transparent, #4A6741, var(--gold), #4A6741, transparent); }
+    .reception .detail-label { color: #4A6741; }
+    .reception .detail-value { color: #2A3A20; }
+    .reception .date-big { color: #4A6741; text-shadow: 0 4px 20px rgba(74, 103, 65, .3); }
+    .reception .date-month { color: #2A3A20; }
+    .reception .date-year { color: rgba(74, 103, 65, .7); }
+
+    /* FLIP CLOCK COUNTDOWN */
+    .countdown { display: flex; gap: clamp(.5rem, 2vw, 1.5rem); justify-content: center; margin-top: 1.5rem; flex-wrap: wrap; z-index: 10; position: relative; }
+    .countdown-item { display: flex; flex-direction: column; align-items: center; min-width: clamp(55px, 14vw, 75px); }
+    .flip-tile { position: relative; width: clamp(50px, 13vw, 70px); height: clamp(50px, 13vw, 70px); }
+    .flip-tile-inner { position: relative; width: 100%; height: 100%; border-radius: 8px; background: linear-gradient(180deg, #2a1a00 0%, #1a0a00 50%, #0f0500 100%); border: 1px solid rgba(212, 175, 55, .3); display: flex; align-items: center; justify-content: center; box-shadow: 0 5px 15px rgba(0, 0, 0, .5), inset 0 1px 0 rgba(212, 175, 55, .2); overflow: hidden; }
+    .flip-tile-inner::after { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 1px; background: rgba(0, 0, 0, .4); }
+    .flip-number { font-family: 'Cinzel Decorative', cursive; font-size: clamp(1.3rem, 4vw, 2rem); color: var(--gold-light); position: relative; z-index: 1; }
+    .countdown-label { font-size: clamp(.55rem, 1.5vw, .65rem); letter-spacing: .2em; text-transform: uppercase; color: rgba(212, 175, 55, .7); margin-top: .4rem; }
+    .reception .flip-tile-inner { background: linear-gradient(180deg, #2a3520 0%, #1a2510 50%, #0f1505 100%); border-color: rgba(74, 103, 65, .4); }
+    .reception .flip-number { background: linear-gradient(180deg, #7A9B6F, #4A6741); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .reception .countdown-label { color: rgba(74, 103, 65, .7); }
+    .mehendi-section .flip-tile-inner { background: linear-gradient(180deg, #3d1a00 0%, #2a1000 50%, #1a0800 100%); border-color: rgba(192, 88, 11, .4); }
+    .mehendi-section .flip-number { background: linear-gradient(180deg, var(--saffron-light), var(--saffron)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .mehendi-section .countdown-label { color: rgba(139, 70, 0, .6); }
+
+    /* TIMELINE */
+    .timeline { position: relative; padding: 2rem 0; max-width: 500px; margin: 2rem auto; }
+    .timeline-line { position: absolute; left: 50%; top: 0; bottom: 0; width: 2px; background: rgba(212, 175, 55, .15); transform: translateX(-50%); }
+    .timeline-progress { position: absolute; left: 50%; top: 0; width: 2px; height: 0%; background: linear-gradient(180deg, var(--gold), var(--saffron)); transform: translateX(-50%); transition: height 0.5s var(--ease-out-expo); box-shadow: 0 0 10px rgba(212, 175, 55, .4); }
+    .timeline-node { position: relative; display: flex; align-items: center; margin-bottom: 2.5rem; width: 100%; }
+    .timeline-node:nth-child(odd) { flex-direction: row; }
+    .timeline-node:nth-child(even) { flex-direction: row-reverse; }
+    .timeline-dot { position: absolute; left: 50%; transform: translateX(-50%); width: 18px; height: 18px; border: 3px solid var(--gold); border-radius: 50%; background: var(--dark); z-index: 2; transition: all .5s var(--ease-spring); }
+    .timeline-dot.active { background: var(--gold); box-shadow: 0 0 20px rgba(212, 175, 55, .8); transform: translateX(-50%) scale(1.4); }
+    .timeline-content { width: 42%; padding: 1.2rem; background: rgba(212, 175, 55, .05); border: 1px solid rgba(212, 175, 55, .2); border-radius: 12px; font-size: clamp(.75rem, 2vw, .9rem); color: var(--cream); transition: transform 0.3s var(--ease-out-expo), box-shadow 0.3s; }
+    .timeline-content:hover { transform: translateY(-3px); box-shadow: 0 8px 20px rgba(212, 175, 55, .1); }
+    .timeline-content h4 { font-family: 'Cinzel Decorative', cursive; color: var(--gold); font-size: clamp(.8rem, 2.2vw, 1rem); margin-bottom: .3rem; }
+    .timeline-content p { color: var(--peach); font-style: italic; }
+    @media (max-width:480px) { .timeline-content { width: 38%; font-size: .7rem; padding: .8rem; } }
+
+    /* BLESSINGS MARQUEE */
+    .blessings-marquee { overflow: hidden; background: linear-gradient(180deg, #050000, #0a0000, #050000); padding: 1.5rem 0; border-top: 1px solid rgba(212, 175, 55, .1); border-bottom: 1px solid rgba(212, 175, 55, .1); }
+    .blessings-track { display: flex; width: max-content; animation: marqueeScroll 30s linear infinite; }
+    .blessings-track span { font-family: 'Noto Serif Devanagari', 'Cormorant Garamond', serif; font-size: clamp(1rem, 3vw, 1.4rem); color: var(--gold); white-space: nowrap; padding: 0 2rem; opacity: .8; letter-spacing: .1em; }
+    @keyframes marqueeScroll { from { transform: translateX(0) } to { transform: translateX(-50%) } }
+
+    /* RSVP */
+    #rsvp { background: linear-gradient(160deg, #0A0000 0%, #1A0500 100%); padding: clamp(3rem, 8vw, 6rem) 1rem clamp(7rem, 15vh, 10rem); text-align: center; }
+    .rsvp-inner { max-width: 700px; margin: 0 auto; }
+    .rsvp-heading { font-family: 'Cinzel Decorative', cursive; font-size: clamp(1.5rem, 5vw, 3rem); background: linear-gradient(135deg, var(--gold-light), var(--gold), var(--saffron)); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 1rem; }
+    .rsvp-sub { color: var(--peach); font-size: clamp(1rem, 3vw, 1.3rem); font-style: italic; margin-bottom: 2rem; }
+    .rsvp-contact { display: flex; flex-direction: column; gap: 1rem; align-items: center; }
+    .rsvp-card { background: rgba(212, 175, 55, .05); border: 1px solid rgba(212, 175, 55, .25); border-radius: 12px; padding: 1.2rem 2rem; width: min(500px, 90vw); transition: transform .4s var(--ease-out-expo), box-shadow .4s var(--ease-out-expo); }
+    .rsvp-card:hover { transform: translateY(-5px); box-shadow: 0 10px 30px rgba(212, 175, 55, .15); background: rgba(212, 175, 55, .08); }
+    .rsvp-card-title { font-size: .75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-bottom: .4rem; }
+    .rsvp-card-value { font-size: clamp(1rem, 3vw, 1.3rem); color: var(--cream); font-family: 'Cormorant Garamond', serif; }
+    .contact-cards { display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center; margin-top: 1rem; width: min(500px, 90vw); }
+    .contact-card { flex: 1 1 200px; background: rgba(212, 175, 55, .05); border: 1px solid rgba(212, 175, 55, .2); border-radius: 12px; padding: 1rem 1.5rem; text-align: center; transition: transform .3s, background .3s; }
+    .contact-card:hover { background: rgba(212, 175, 55, .12); transform: translateY(-3px); }
+    .contact-card-label { font-size: .65rem; letter-spacing: .2em; text-transform: uppercase; color: rgba(212, 175, 55, .6); margin-bottom: .3rem; }
+    .contact-card-name { font-family: 'Cormorant Garamond', serif; font-size: clamp(1rem, 3vw, 1.2rem); color: var(--cream); font-weight: 600; margin-bottom: .4rem; }
+    .contact-card-phone { display: inline-flex; align-items: center; gap: .4rem; font-size: clamp(.9rem, 2.5vw, 1.1rem); color: var(--gold); text-decoration: none; letter-spacing: .05em; transition: color 0.3s; }
+    .contact-card-phone:hover { color: var(--gold-light); }
+
+    /* ACTION BUTTONS */
+    .action-buttons { display: flex; gap: 1rem; flex-wrap: wrap; justify-content: center; margin-top: 2.5rem; position: relative; z-index: 10; }
+    .action-btn { display: inline-flex; align-items: center; gap: .5rem; padding: .8rem 1.8rem; background: linear-gradient(135deg, rgba(212, 175, 55, .15), rgba(212, 175, 55, .05)); border: 1px solid rgba(212, 175, 55, .4); border-radius: 50px; color: var(--gold); font-family: 'Cormorant Garamond', serif; font-size: clamp(.9rem, 2.5vw, 1.1rem); letter-spacing: .1em; cursor: pointer; transition: all .4s var(--ease-out-expo); text-decoration: none; white-space: nowrap; }
+    .action-btn:hover { background: linear-gradient(135deg, rgba(212, 175, 55, .3), rgba(212, 175, 55, .1)); transform: translateY(-4px); box-shadow: 0 10px 30px rgba(212, 175, 55, .2); }
+
+    /* MUSIC BUTTON */
+    .music-btn { position: fixed; bottom: 2rem; left: 2rem; width: 55px; height: 55px; border-radius: 50%; background: rgba(10, 0, 0, .8); border: 2px solid rgba(212, 175, 55, .4); display: flex; align-items: center; justify-content: center; cursor: pointer; z-index: 1001; transition: all .4s var(--ease-spring); backdrop-filter: blur(10px); transform: scale(0); opacity: 0; }
+    .music-btn.visible { transform: scale(1); opacity: 1; }
+    .music-btn:hover { border-color: var(--gold); transform: scale(1.1); }
+    .music-btn.playing { animation: musicPulse 1.5s ease-in-out infinite; border-color: var(--gold); }
+    @keyframes musicPulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, .4) } 50% { box-shadow: 0 0 0 15px rgba(212, 175, 55, 0) } }
+    .music-icon { font-size: 1.4rem; transition: transform .3s; }
+    .music-btn.playing .music-icon { animation: vinylSpin 3s linear infinite; }
+    @keyframes vinylSpin { to { transform: rotate(360deg); } }
+
+    /* FOOTER */
+    footer { background: #050000; text-align: center; padding: 3rem 1rem; color: rgba(212, 175, 55, .4); font-size: .8rem; letter-spacing: .15em; }
+    footer span { color: var(--gold); }
+
+    /* PREMIUM SCROLL REVEAL ANIMATIONS */
+    .reveal { opacity: 0; transform: translateY(40px); transition: opacity 1.2s var(--ease-out-expo), transform 1.2s var(--ease-out-expo); will-change: opacity, transform; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-left { opacity: 0; transform: translateX(-50px); transition: opacity 1.2s var(--ease-out-expo), transform 1.2s var(--ease-out-expo); will-change: opacity, transform; }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+    .reveal-right { opacity: 0; transform: translateX(50px); transition: opacity 1.2s var(--ease-out-expo), transform 1.2s var(--ease-out-expo); will-change: opacity, transform; }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+    .reveal-scale { opacity: 0; transform: scale(0.9); transition: opacity 1.2s var(--ease-out-expo), transform 1.2s var(--ease-out-expo); will-change: opacity, transform; }
+    .reveal-scale.visible { opacity: 1; transform: scale(1); }
+
+    .delay-1 { transition-delay: .1s; } .delay-2 { transition-delay: .2s; } .delay-3 { transition-delay: .3s; }
+    .delay-4 { transition-delay: .4s; } .delay-5 { transition-delay: .5s; } .delay-6 { transition-delay: .6s; } .delay-7 { transition-delay: .7s; }
+
+    /* MOBILE BOTTOM NAV */
+    .mobile-nav { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 1000; background: rgba(10, 0, 0, .95); backdrop-filter: blur(15px); border-top: 1px solid rgba(212, 175, 55, .2); padding: .5rem 0 calc(.5rem + env(safe-area-inset-bottom)); transform: translateY(100%); transition: transform 0.6s var(--ease-out-expo); }
+    .mobile-nav.visible { transform: translateY(0); }
+    @media (max-width:600px) {
+      .mobile-nav { display: flex; justify-content: space-around; }
+      .music-btn { bottom: calc(5rem + env(safe-area-inset-bottom)); left: 1rem; width: 45px; height: 45px; }
+      footer { padding-bottom: calc(6rem + env(safe-area-inset-bottom)); }
+    }
+    .mobile-nav-item { display: flex; flex-direction: column; align-items: center; gap: .3rem; color: rgba(212, 175, 55, .4); font-size: .65rem; text-decoration: none; letter-spacing: .1em; text-transform: uppercase; transition: color .3s; -webkit-tap-highlight-color: transparent; cursor: pointer; }
+    .mobile-nav-item.active { color: var(--gold-light); }
+    .mobile-nav-item span:first-child { font-size: 1.3rem; transition: transform 0.3s var(--ease-spring); }
+    .mobile-nav-item.active span:first-child { transform: translateY(-3px) scale(1.1); }
+
+    /* Touch ripple */
+    .touch-ripple { position: absolute; border-radius: 50%; background: rgba(212, 175, 55, .3); transform: scale(0); animation: rippleEffect .6s ease-out; pointer-events: none; }
+    @keyframes rippleEffect { to { transform: scale(4); opacity: 0; } }
+
+    /* SPOTLIGHT */
+    .section-spotlight { position: absolute; inset: 0; pointer-events: none; z-index: 1; opacity: 0; transition: opacity .5s; }
+    .section:hover .section-spotlight { opacity: 1; }
+  </style>
+</head>
+
+<body>
+
+  <div id="scrollProgress"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <div id="loader">
+    <div class="loader-mandala-container">
+      <div class="loader-mandala-ring"></div>
+      <div class="loader-mandala-ring"></div>
+    </div>
+  </div>
+
+  <button class="lang-switcher-btn" id="langBtn">
+    <span>A / ಅ</span>
+  </button>
+
+  <div id="doorOverlay">
+    <div class="door-scene">
+      
+      <div class="door-wrapper door-left" id="doorLeft">
+        <div class="door-panel">
+          <div class="hanging-bell-container"><div class="bell">🔔</div></div>
+          <div class="door-pattern"></div>
+          <div class="door-square"></div>
+          <div class="door-square"></div>
+          <div class="door-square"></div>
+          <div class="door-handle"></div>
+        </div>
+      </div>
+
+      <div class="door-wrapper door-right" id="doorRight">
+        <div class="door-panel">
+          <div class="hanging-bell-container"><div class="bell">🔔</div></div>
+          <div class="door-pattern"></div>
+          <div class="door-square"></div>
+          <div class="door-square"></div>
+          <div class="door-square"></div>
+          <div class="door-handle"></div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="door-lock-container" id="doorLock">
+      <div class="door-lock-circle">
+        <div class="lock-motif">ॐ</div>
+      </div>
+      <div class="tap-text-wrapper"><div class="tap-text" data-i18n="tap_enter">Tap to Enter</div></div>
+    </div>
+  </div>
+
+  <div class="petals-canvas" id="petalsCanvas"></div>
+
+  <nav class="menu-bar" id="menuBar">
+    <div class="menu-logo">
+      <img src="ganesha.png" alt="Lord Ganesha" class="menu-ganesha">
+    </div>
+    <ul class="menu-links">
+      <li><a href="#hero" data-i18n="nav_home">Home</a></li>
+      <li><a href="#mehendi" data-i18n="nav_meh">Mehendi</a></li>
+      <li><a href="#wedding" data-i18n="nav_wed">Wedding</a></li>
+      <li><a href="#reception" data-i18n="nav_rec">Reception</a></li>
+      <li><a href="#rsvp" data-i18n="nav_rsvp">RSVP</a></li>
+    </ul>
+  </nav>
+
+  <div class="nav-dots" id="navDots">
+    <div class="nav-dot active" data-target="hero" data-i18n-attr="nav_home" data-label="Home"></div>
+    <div class="nav-dot" data-target="mehendi" data-i18n-attr="nav_meh" data-label="Mehendi"></div>
+    <div class="nav-dot" data-target="wedding" data-i18n-attr="nav_wed" data-label="Wedding"></div>
+    <div class="nav-dot" data-target="reception" data-i18n-attr="nav_rec" data-label="Reception"></div>
+    <div class="nav-dot" data-target="rsvp" data-i18n-attr="nav_rsvp" data-label="RSVP"></div>
+  </div>
+
+  <section class="section" id="hero">
+    <div class="section-spotlight" id="heroSpotlight"></div>
+    <svg class="mandala-bg" id="heroMandala" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="200" cy="200" r="180" fill="none" stroke="currentColor" stroke-width=".5" opacity=".3" />
+      <circle cx="200" cy="200" r="150" fill="none" stroke="currentColor" stroke-width=".3" opacity=".2" />
+      <circle cx="200" cy="200" r="120" fill="none" stroke="currentColor" stroke-width=".3" opacity=".15" />
+      <g opacity=".15">
+        <path d="M200 20 L210 200 L200 380 L190 200Z" fill="currentColor" />
+        <path d="M20 200 L200 210 L380 200 L200 190Z" fill="currentColor" />
+        <path d="M72 72 L210 190 L328 328 L190 210Z" fill="currentColor" />
+        <path d="M328 72 L210 210 L72 328 L190 190Z" fill="currentColor" />
+      </g>
+    </svg>
+    <div class="hero-border"></div>
+    <div class="hero-corner tl"></div>
+    <div class="hero-corner tr"></div>
+    <div class="hero-corner bl"></div>
+    <div class="hero-corner br"></div>
+
+    <div class="hero-content-wrapper" id="heroContent">
+      <img src="ganesha.png" alt="Lord Ganesha" class="hero-ganesha reveal delay-1">
+      <p class="hero-shubh reveal delay-2" data-i18n="shubh_vivah">॥ शुभ विवाह ॥</p>
+      <p class="hero-invite reveal delay-2" data-i18n="together_fam">Together with their families</p>
+      <h1 class="hero-names reveal delay-3" data-i18n-html="hero_names">
+        Sharanya <span class="hero-amp">&</span> Jagadish
+      </h1>
+      <p class="hero-year reveal delay-4" data-i18n="may_2026">✧ MAY 2026 ✧</p>
+      <div class="ornament reveal delay-4">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line"></div>
+      </div>
+      <div class="hero-events reveal delay-5">
+        <div class="hero-event-pill" data-target="mehendi">🌿 <span data-i18n="pill_meh">Mehendi · May 12</span></div>
+        <div class="hero-event-pill" data-target="wedding">💍 <span data-i18n="pill_wed">Wedding · May 14</span></div>
+        <div class="hero-event-pill" data-target="reception">🦚 <span data-i18n="pill_rec">Reception · May 14</span></div>
+      </div>
+      <div style="margin-top:1.5rem;" class="reveal delay-6">
+        <div class="countdown" id="heroCountdown"></div>
+      </div>
+    </div>
+    <div class="scroll-hint"><span data-i18n="scroll_hint">Scroll to explore</span><span style="font-size:1.2rem">↓</span></div>
+  </section>
+
+  <section style="background:linear-gradient(180deg,#0A0000,#1A0500);padding:3rem 1rem;" id="timelineSection">
+    <p style="text-align:center;font-family:'Cinzel Decorative',cursive;font-size:clamp(1.2rem,4vw,2rem);color:var(--gold);margin-bottom:.5rem;"
+      class="reveal" data-i18n="timeline_title">Celebration Timeline</p>
+    <div class="ornament reveal">
+      <div class="ornament-line"></div>
+      <div class="ornament-diamond"></div>
+      <div class="ornament-line"></div>
+    </div>
+    <div class="timeline" id="timeline">
+      <div class="timeline-line"></div>
+      <div class="timeline-progress" id="timelineProgress"></div>
+      <div class="timeline-node reveal-left delay-1">
+        <div class="timeline-content">
+          <h4>🌿 <span data-i18n="nav_meh">Mehendi</span></h4>
+          <p data-i18n="time_meh">May 12, 2026 · 7 PM</p>
+          <p style="opacity:.6;font-size:.75rem;margin-top:.2rem;" data-i18n="venue_meh">Sharanye Nivas, Belman, Karkala</p>
+        </div>
+        <div class="timeline-dot" data-index="0"></div>
+      </div>
+      <div class="timeline-node reveal-right delay-2">
+        <div class="timeline-content">
+          <h4>💍 <span data-i18n="nav_wed">Wedding</span></h4>
+          <p data-i18n="time_wed">May 14, 2026 · 10:51 AM</p>
+          <p style="opacity:.6;font-size:.75rem;margin-top:.2rem;" data-i18n="venue_wed">Sanjeeva Shetty Hall, Moodbidri</p>
+        </div>
+        <div class="timeline-dot" data-index="1"></div>
+      </div>
+      <div class="timeline-node reveal delay-3">
+        <div class="timeline-content">
+          <h4>🦚 <span data-i18n="nav_rec">Reception</span></h4>
+          <p data-i18n="time_rec">May 14, 2026 · 7 PM</p>
+          <p style="opacity:.6;font-size:.75rem;margin-top:.2rem;" data-i18n="venue_rec">Sagar Auditorium, Panemangaluru</p>
+        </div>
+        <div class="timeline-dot" data-index="2"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section mehendi mehendi-section" id="mehendi">
+    <div class="mehendi-bg-pattern"></div>
+    <div class="section-spotlight"></div>
+    <svg class="mandala-bg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" style="color:#8B5E3C;">
+      <circle cx="200" cy="200" r="190" fill="none" stroke="currentColor" stroke-width=".3" opacity=".15" />
+      <circle cx="200" cy="200" r="160" fill="none" stroke="currentColor" stroke-width=".3" opacity=".1" />
+      <g opacity=".1">
+        <path d="M200 10 Q250 200 200 390 Q150 200 200 10" fill="currentColor" />
+      </g>
+    </svg>
+    <div class="section-inner">
+      <span class="section-badge reveal delay-1">🌿 <span data-i18n="badge_meh">Day One · Mehendi Ceremony</span></span>
+      <div class="mehendi-icon reveal delay-2">🪷</div>
+      <p class="section-heading reveal delay-2" data-i18n="head_meh">Mehendi Ceremony</p>
+      <p style="font-size:clamp(.9rem,2.5vw,1.1rem);color:#8B5E3C;letter-spacing:.15em;margin-bottom:.5rem;" class="reveal delay-2" data-i18n="word_of">of</p>
+      <p class="section-name mehendi-name-color reveal delay-3" data-i18n="name_bride">Sharanya</p>
+      <div class="ornament reveal delay-3">
+        <div class="ornament-line" style="background:linear-gradient(90deg,transparent,#C0580B,transparent)"></div>
+        <div class="ornament-diamond" style="background:#C0580B"></div>
+        <div class="ornament-line" style="background:linear-gradient(90deg,transparent,#C0580B,transparent)"></div>
+      </div>
+      <p style="font-size:clamp(.9rem,2.5vw,1.1rem);color:#8B5E3C;font-style:italic;max-width:400px;text-align:center;" class="reveal delay-3" data-i18n-html="desc_meh">
+        We cordially invite you to the<br>Mehendi Ceremony of our beloved Sharanya
+      </p>
+      <div class="date-display reveal delay-4">
+        <div class="date-side"><span class="date-month" style="color:#5C2000;" data-i18n="may">May</span></div>
+        <span class="date-big" style="color:var(--saffron)">12</span>
+        <div class="date-side">
+          <span style="font-size:clamp(1rem,3vw,1.5rem);color:#5C2000;font-style:italic;" data-i18n="th">th</span>
+          <span class="date-year">2026</span>
+        </div>
+      </div>
+      <div class="detail-card reveal-scale delay-4" data-tilt>
+        <div class="card-shine"></div>
+        <div class="detail-row"><span class="detail-icon">📅</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_date">Date</div><div class="detail-value" data-i18n="val_date_meh">Tuesday, May 12th, 2026</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">🕖</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_time">Time</div><div class="detail-value" data-i18n="val_time_meh">7:00 PM Onwards</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">📍</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_venue">Venue</div><div class="detail-value" data-i18n="venue_meh">Sharanye Nivas, Belman, Karkala</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">👗</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_dress">Dress Code</div><div class="detail-value" data-i18n="val_dress_meh">Ethnic / Traditional Wear</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">🎶</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_cele">Celebrations</div><div class="detail-value" data-i18n="val_cele_meh">Music · Dance · Henna · Dinner</div></div>
+        </div>
+      </div>
+      <a class="map-placeholder reveal delay-5" href="https://maps.app.goo.gl/C44eLP5epoM1PbC9A?g_st=iw" target="_blank" rel="noopener">📍 <span data-i18n="btn_map">View on Google Maps</span></a>
+      <div class="countdown reveal delay-5" id="mehCountdown" style="margin-top:1.5rem;"></div>
+    </div>
+  </section>
+
+  <section class="section wedding" id="wedding">
+    <div class="wedding-bg-pattern"></div>
+    <div class="wedding-arch"></div>
+    <div class="section-spotlight"></div>
+    <svg class="mandala-bg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" style="color:#D4AF37;">
+      <circle cx="200" cy="200" r="195" fill="none" stroke="currentColor" stroke-width=".4" opacity=".1" />
+      <circle cx="200" cy="200" r="165" fill="none" stroke="currentColor" stroke-width=".3" opacity=".08" />
+      <circle cx="200" cy="200" r="135" fill="none" stroke="currentColor" stroke-width=".3" opacity=".05" />
+    </svg>
+    <div class="section-inner">
+      <span class="section-badge reveal delay-1">💍 <span data-i18n="badge_wed">Day Two · Wedding Ceremony</span></span>
+      <img src="ganesha.png" alt="Lord Ganesha" class="reveal delay-1" style="width:clamp(40px, 10vw, 70px); margin-bottom:.8rem; filter:drop-shadow(0 0 15px rgba(212,175,55,.7));">
+      
+      <p style="font-family:'Noto Serif Devanagari',serif;font-size:clamp(1rem,3vw,1.4rem);color:var(--gold);letter-spacing:.1em;margin-bottom:.5rem;" class="reveal delay-2" data-i18n="shubh_vivah_2">शुभ विवाह</p>
+      <p style="font-size:clamp(.9rem,2.5vw,1.05rem);color:var(--peach);letter-spacing:.15em;font-style:italic;" class="reveal delay-2" data-i18n="desc_wed_1">With joy in our hearts, we invite you to the</p>
+      <p class="section-heading reveal delay-2" style="font-size:clamp(1rem,3.5vw,2rem);margin-top:.3rem;" data-i18n="head_wed">Wedding Ceremony of</p>
+      <p class="section-name wedding-name-color reveal delay-3" style="font-size:clamp(2.5rem,9vw,5.5rem);" data-i18n="names_both">Sharanya & Jagadish</p>
+      <div class="ornament reveal delay-3">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line"></div>
+      </div>
+      <div class="date-display reveal delay-4">
+        <div class="date-side">
+          <span class="date-month" data-i18n="may">May</span>
+          <span style="font-size:clamp(.7rem,2vw,.9rem);color:rgba(245,208,96,.5);letter-spacing:.2em;text-transform:uppercase;" data-i18n="thursday">Thursday</span>
+        </div>
+        <span class="date-big">14</span>
+        <div class="date-side">
+          <span style="font-size:clamp(1rem,3vw,1.5rem);color:var(--saffron-light);font-style:italic;" data-i18n="th">th</span>
+          <span class="date-year">2026</span>
+        </div>
+      </div>
+      <div class="detail-card reveal-scale delay-5" data-tilt>
+        <div class="card-shine"></div>
+        <div class="detail-row"><span class="detail-icon">📅</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_date">Date</div><div class="detail-value" data-i18n="val_date_wed">Thursday, May 14th, 2026</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">🕚</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_muhurta">Muhurta Time</div><div class="detail-value" data-i18n="val_muhurta">10:51 AM (Auspicious Muhurta)</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">📍</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_venue">Venue</div><div class="detail-value" data-i18n="venue_wed_full">Sanjeeva Shetty Hall, Ontikatte, Moodbidri</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">🛕</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_ceremony">Ceremony</div><div class="detail-value" data-i18n="val_ceremony_wed">Traditional Hindu Wedding Rituals</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">🌸</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_dress">Dress Code</div><div class="detail-value" data-i18n="val_dress_wed">Traditional / Saree / Sherwani</div></div>
+        </div>
+      </div>
+      <a class="map-placeholder reveal delay-5" href="https://maps.google.com/?q=Sanjeeva+Shetty+Hall+Ontikatte+Moodbidri" target="_blank" rel="noopener" style="color:var(--gold);border-color:rgba(212,175,55,.3);">📍 <span data-i18n="btn_map">View on Google Maps</span></a>
+      <div class="countdown reveal delay-6" id="wedCountdown" style="margin-top:1.5rem;"></div>
+    </div>
+  </section>
+
+  <section class="section reception" id="reception">
+    <div class="reception-bg-pattern"></div>
+    <div class="reception-arch"></div>
+    <div class="section-spotlight"></div>
+    <svg class="mandala-bg" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" style="color:#4A6741;">
+      <circle cx="200" cy="200" r="185" fill="none" stroke="currentColor" stroke-width=".3" opacity=".1" />
+      <circle cx="200" cy="200" r="155" fill="none" stroke="currentColor" stroke-width=".3" opacity=".08" />
+    </svg>
+    <div class="section-inner">
+      <span class="section-badge reveal delay-1">🦚 <span data-i18n="badge_rec">Day Two Evening · Wedding Reception</span></span>
+      <div class="reveal delay-1" style="font-size:clamp(3rem,8vw,5rem);margin-bottom:.8rem;filter:drop-shadow(0 0 15px rgba(255,255,255,.3));">🦚</div>
+      <p style="font-family:'Noto Serif Devanagari',serif;font-size:clamp(1rem,3vw,1.4rem);color:white;letter-spacing:.1em;margin-bottom:.5rem;opacity:.9;" class="reveal delay-2" data-i18n="shubh_vivah">॥ शुभ विवाह ॥</p>
+      <p style="font-size:clamp(.9rem,2.5vw,1.05rem);color:rgba(255,255,255,.7);letter-spacing:.15em;font-style:italic;" class="reveal delay-2" data-i18n="together_fam">Together with their families</p>
+      <p class="section-name reception-name-color reveal delay-3" style="font-size:clamp(2rem,8vw,4.5rem);" data-i18n="name_bride">Sharanya</p>
+      <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(1.5rem,5vw,3rem);color:white;opacity:.8;" class="reveal delay-3" data-i18n="and">&</p>
+      <p class="section-name reception-name-color reveal delay-3" style="font-size:clamp(2rem,8vw,4.5rem);margin-top:-.3em;" data-i18n="name_groom">Jagadish</p>
+      <div class="ornament reveal delay-3">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line"></div>
+      </div>
+      <p style="font-size:clamp(.9rem,2.5vw,1.1rem);color:rgba(255,255,255,.75);font-style:italic;text-align:center;max-width:400px;" class="reveal delay-3" data-i18n-html="desc_rec">
+        cordially invite you to join the occasion of<br>our <strong style="color:white;">Wedding Reception</strong>
+      </p>
+      <div class="date-display reveal delay-4">
+        <div class="date-side">
+          <span class="date-month" style="color:rgba(255,255,255,.8);" data-i18n="may">May</span>
+          <span style="font-size:clamp(.7rem,2vw,.9rem);color:rgba(255,255,255,.4);letter-spacing:.2em;text-transform:uppercase;" data-i18n="thursday">Thursday</span>
+        </div>
+        <span class="date-big" style="color:#4A6741;background:white;padding:0 .2em;border-radius:8px;">14</span>
+        <div class="date-side">
+          <span style="font-size:clamp(1rem,3vw,1.5rem);color:rgba(255,255,255,.7);font-style:italic;" data-i18n="th">th</span>
+          <span class="date-year" style="color:rgba(255,255,255,.5);">2026</span>
+        </div>
+      </div>
+      <div class="detail-card reveal-scale delay-5" data-tilt>
+        <div class="card-shine"></div>
+        <div class="detail-row"><span class="detail-icon">📅</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_date">Date</div><div class="detail-value" data-i18n="val_date_wed">Thursday, May 14th, 2026</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">🕖</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_time">Time</div><div class="detail-value" data-i18n="val_time_rec">7:00 PM Onwards</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">📍</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_venue">Venue</div><div class="detail-value" data-i18n="venue_rec">Sagar Auditorium, Panemangaluru</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">🍽️</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_cele">Celebrations</div><div class="detail-value" data-i18n="val_cele_rec">Grand Dinner · Music · Dance</div></div>
+        </div>
+        <div class="detail-row"><span class="detail-icon">👔</span>
+          <div class="detail-text"><div class="detail-label" data-i18n="lbl_dress">Dress Code</div><div class="detail-value" data-i18n="val_dress_rec">Formal / Traditional / Semi-formal</div></div>
+        </div>
+      </div>
+      <a class="map-placeholder reveal delay-5" href="https://maps.google.com/?q=Sagar+Auditorium+Panemangaluru" target="_blank" rel="noopener" style="color:#4A6741;border-color:rgba(74,103,65,.4);">📍 <span data-i18n="btn_map">View on Google Maps</span></a>
+      <div class="countdown reveal delay-6" id="recCountdown" style="margin-top:1.5rem;"></div>
+    </div>
+  </section>
+
+  <div class="blessings-marquee">
+    <div class="blessings-track">
+      <span>✧ शुभ विवाह ✧</span><span>May love bloom forever</span>
+      <span>✧ आशीर्वाद ✧</span><span>Congratulations</span>
+      <span>✧ सौभाग्यवती भव ✧</span><span>Two hearts, one soul</span>
+      <span>✧ शुभमंगल ✧</span><span>Blessings & Joy</span>
+      <span>✧ शुभ विवाह ✧</span><span>May love bloom forever</span>
+      <span>✧ आशीर्वाद ✧</span><span>Congratulations</span>
+      <span>✧ सौभाग्यवती भव ✧</span><span>Two hearts, one soul</span>
+      <span>✧ शुभमंगल ✧</span><span>Blessings & Joy</span>
+    </div>
+  </div>
+
+  <section id="rsvp">
+    <div class="rsvp-inner">
+      <img src="ganesha.png" alt="Lord Ganesha" class="reveal" style="width:60px; margin-bottom:1rem; filter:drop-shadow(0 0 20px rgba(212,175,55,.7));">
+      
+      <h2 class="rsvp-heading reveal" data-i18n="rsvp_title">Join Our Celebration</h2>
+      <p class="rsvp-sub reveal delay-1" data-i18n="rsvp_sub">Your presence will make our joy complete</p>
+      <div class="ornament reveal delay-1">
+        <div class="ornament-line"></div>
+        <div class="ornament-diamond"></div>
+        <div class="ornament-line"></div>
+      </div>
+
+      <div class="rsvp-contact">
+        <div class="rsvp-card reveal delay-2">
+          <div class="rsvp-card-title">📌 <span data-i18n="rsvp_card_1_title">Mehendi Venue</span></div>
+          <div class="rsvp-card-value" data-i18n="venue_meh">Sharanye Nivas, Belman, Karkala</div>
+          <div style="font-size:.85rem;color:rgba(245,208,167,.6);margin-top:.3rem;" data-i18n="time_meh">May 12, 2026 · 7:00 PM</div>
+          <a class="map-placeholder" href="https://maps.app.goo.gl/C44eLP5epoM1PbC9A?g_st=iw" target="_blank" rel="noopener" style="margin-top:.5rem;">📍 <span data-i18n="btn_dir">Directions</span></a>
+        </div>
+        <div class="rsvp-card reveal delay-3">
+          <div class="rsvp-card-title">💍 <span data-i18n="rsvp_card_2_title">Wedding Venue</span></div>
+          <div class="rsvp-card-value" data-i18n="venue_wed_full">Sanjeeva Shetty Hall, Ontikatte, Moodbidri</div>
+          <div style="font-size:.85rem;color:rgba(245,208,167,.6);margin-top:.3rem;" data-i18n="time_wed">May 14, 2026 · 10:51 AM</div>
+          <a class="map-placeholder" href="https://maps.google.com/?q=Sanjeeva+Shetty+Hall+Moodbidri" target="_blank" rel="noopener" style="margin-top:.5rem;">📍 <span data-i18n="btn_dir">Directions</span></a>
+        </div>
+        <div class="rsvp-card reveal delay-4">
+          <div class="rsvp-card-title">🥂 <span data-i18n="rsvp_card_3_title">Reception Venue</span></div>
+          <div class="rsvp-card-value" data-i18n="venue_rec">Sagar Auditorium, Panemangaluru</div>
+          <div style="font-size:.85rem;color:rgba(245,208,167,.6);margin-top:.3rem;" data-i18n="time_rec">May 14, 2026 · 7:00 PM</div>
+          <a class="map-placeholder" href="https://maps.google.com/?q=Sagar+Auditorium+Panemangaluru" target="_blank" rel="noopener" style="margin-top:.5rem;">📍 <span data-i18n="btn_dir">Directions</span></a>
+        </div>
+      </div>
+
+      <div style="margin-top:2rem;" class="reveal delay-5">
+        <p style="color:var(--gold);font-family:'Cinzel Decorative',cursive;font-size:.85rem;letter-spacing:.15em;text-transform:uppercase;margin-bottom:1rem;" data-i18n="rsvp_enq">📞 For RSVP & Enquiries</p>
+        <div class="contact-cards">
+          <div class="contact-card">
+            <div class="contact-card-label" data-i18n="bride_fam">Bride's Family</div>
+            <div class="contact-card-name" data-i18n="fam_1">Chandrashekhar Saliyan</div>
+            <a class="contact-card-phone" href="tel:+919845583482">📱 98455 83482</a>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card-label" data-i18n="bride_fam">Bride's Family</div>
+            <div class="contact-card-name" data-i18n="fam_2">Harini Saliyan</div>
+            <a class="contact-card-phone" href="tel:+919980642378">📱 99806 42378</a>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top:2.5rem;padding:1.5rem;border:1px solid rgba(212,175,55,.2);border-radius:16px;max-width:400px;margin-left:auto;margin-right:auto;" class="reveal delay-6">
+        <p style="color:var(--gold);font-family:'Cinzel Decorative',cursive;font-size:1rem;margin-bottom:.5rem;" data-i18n="with_love">With Love & Blessings</p>
+        <p style="color:var(--peach);font-size:clamp(1.2rem,4vw,1.6rem);font-style:italic;font-family:'Cormorant Garamond',serif;" data-i18n="names_both">Sharanya & Jagadish</p>
+        <p style="color:rgba(245,208,167,.5);font-size:.8rem;margin-top:.5rem;letter-spacing:.1em;" data-i18n="together_fam">Together with their families</p>
+      </div>
+
+      <div class="action-buttons reveal delay-7">
+        <a class="action-btn" href="https://wa.me/?text=Sharanya%20%26%20Jagadish%20are%20getting%20married!%20Join%20us%20on%20May%2012-14%2C%202026%20%F0%9F%8C%B8%F0%9F%92%8D%F0%9F%A6%9A%20https%3A%2F%2Fsharanya-jagadish.vercel.app%2F" target="_blank" rel="noopener">💬 <span data-i18n="btn_wa">Share on WhatsApp</span></a>
+        <button class="action-btn" id="copyLinkBtn" onclick="copyInviteLink()">🔗 <span data-i18n="btn_link">Copy Link</span></button>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>✧ <span data-i18n="names_both">Sharanya & Jagadish</span> ✧ <span data-i18n="may_2026">MAY 2026</span> ✧ <span data-i18n="with_love">With Love & Blessings</span> ✧</p>
+    <p style="margin-top:.5rem;font-size:.7rem;">🪷 <span data-i18n="footer_msg">May your presence bless this union</span> 🪷</p>
+  </footer>
+
+  <button class="music-btn" id="musicBtn" aria-label="Toggle music"><span class="music-icon">🎵</span></button>
+
+  <nav class="mobile-nav" id="mobileNav">
+    <div class="mobile-nav-item active" data-target="hero"><span>🏠</span><span data-i18n="nav_home">Home</span></div>
+    <div class="mobile-nav-item" data-target="mehendi"><span>🌿</span><span data-i18n="nav_meh">Mehendi</span></div>
+    <div class="mobile-nav-item" data-target="wedding"><span>💍</span><span data-i18n="nav_wed">Wedding</span></div>
+    <div class="mobile-nav-item" data-target="reception"><span>🦚</span><span data-i18n="nav_rec">Reception</span></div>
+    <div class="mobile-nav-item" data-target="rsvp"><span>💌</span><span data-i18n="nav_rsvp">RSVP</span></div>
+  </nav>
+
+  <audio id="weddingAudio" loop preload="auto">
+    <source src="kannada-wedding-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    (function () {
+      'use strict';
+
+      const isMobile = window.matchMedia('(pointer:coarse)').matches || window.innerWidth <= 768;
+
+      /* ── BILINGUAL TRANSLATION DICTIONARY ── */
+      const i18n = {
+        "tap_enter": { en: "Tap to Enter", kn: "ತೆರೆಯಲು ಕ್ಲಿಕ್ ಮಾಡಿ" },
+        "nav_home": { en: "Home", kn: "ಮುಖಪುಟ" },
+        "nav_meh": { en: "Mehendi", kn: "ಮೆಹಂದಿ" },
+        "nav_wed": { en: "Wedding", kn: "ವಿವಾಹ" },
+        "nav_rec": { en: "Reception", kn: "ಆರತಕ್ಷತೆ" },
+        "nav_rsvp": { en: "RSVP", kn: "ಆರ್.ಎಸ್.ವಿ.ಪಿ" },
+        "shubh_vivah": { en: "॥ शुभ विवाह ॥", kn: "॥ ಶುಭ ವಿವಾಹ ॥" },
+        "shubh_vivah_2": { en: "शुभ विवाह", kn: "ಶುಭ ವಿವಾಹ" },
+        "together_fam": { en: "Together with their families", kn: "ಕುಟುಂಬದವರೊಂದಿಗೆ" },
+        "hero_names": { en: "Sharanya <span class='hero-amp'>&</span> Jagadish", kn: "ಶರಣ್ಯ <span class='hero-amp'>&</span> ಜಗದೀಶ್" },
+        "names_both": { en: "Sharanya & Jagadish", kn: "ಶರಣ್ಯ & ಜಗದೀಶ್" },
+        "name_bride": { en: "Sharanya", kn: "ಶರಣ್ಯ" },
+        "name_groom": { en: "Jagadish", kn: "ಜಗದೀಶ್" },
+        "and": { en: "&", kn: "&" },
+        "may_2026": { en: "✧ MAY 2026 ✧", kn: "✧ ಮೇ 2026 ✧" },
+        "pill_meh": { en: "Mehendi · May 12", kn: "ಮೆಹಂದಿ · ಮೇ 12" },
+        "pill_wed": { en: "Wedding · May 14", kn: "ವಿವಾಹ · ಮೇ 14" },
+        "pill_rec": { en: "Reception · May 14", kn: "ಆರತಕ್ಷತೆ · ಮೇ 14" },
+        "scroll_hint": { en: "Scroll to explore", kn: "ಕೆಳಗೆ ಸ್ಕ್ರಾಲ್ ಮಾಡಿ" },
+        "timeline_title": { en: "Celebration Timeline", kn: "ಕಾರ್ಯಕ್ರಮದ ವಿವರಗಳು" },
+        "time_meh": { en: "May 12, 2026 · 7 PM", kn: "ಮೇ 12, 2026 · ಸಂಜೆ 7 ಗಂಟೆಗೆ" },
+        "time_wed": { en: "May 14, 2026 · 10:51 AM", kn: "ಮೇ 14, 2026 · ಬೆಳಿಗ್ಗೆ 10:51 ಕ್ಕೆ" },
+        "time_rec": { en: "May 14, 2026 · 7 PM", kn: "ಮೇ 14, 2026 · ಸಂಜೆ 7 ಗಂಟೆಗೆ" },
+        "venue_meh": { en: "Sharanye Nivas, Belman, Karkala", kn: "ಶರಣ್ಯ ನಿವಾಸ, ಬೆಳ್ಮಣ್, ಕಾರ್ಕಳ" },
+        "venue_wed": { en: "Sanjeeva Shetty Hall, Moodbidri", kn: "ಸಂಜೀವ ಶೆಟ್ಟಿ ಹಾಲ್, ಮೂಡುಬಿದಿರೆ" },
+        "venue_wed_full": { en: "Sanjeeva Shetty Hall, Ontikatte, Moodbidri", kn: "ಸಂಜೀವ ಶೆಟ್ಟಿ ಹಾಲ್, ಒಂಟಿಕಟ್ಟೆ, ಮೂಡುಬಿದಿರೆ" },
+        "venue_rec": { en: "Sagar Auditorium, Panemangaluru", kn: "ಸಾಗರ್ ಆಡಿಟೋರಿಯಂ, ಪಾಣೆಮಂಗಳೂರು" },
+        "badge_meh": { en: "Day One · Mehendi Ceremony", kn: "ಮೊದಲ ದಿನ · ಮೆಹಂದಿ ಶಾಸ್ತ್ರ" },
+        "badge_wed": { en: "Day Two · Wedding Ceremony", kn: "ಎರಡನೇ ದಿನ · ವಿವಾಹ ಮಹೋತ್ಸವ" },
+        "badge_rec": { en: "Day Two Evening · Wedding Reception", kn: "ಎರಡನೇ ದಿನ ಸಂಜೆ · ಆರತಕ್ಷತೆ ಸಮಾರಂಭ" },
+        "head_meh": { en: "Mehendi Ceremony", kn: "ಮೆಹಂದಿ ಶಾಸ್ತ್ರ" },
+        "head_wed": { en: "Wedding Ceremony of", kn: "ವಿವಾಹ ಮಹೋತ್ಸವ" },
+        "word_of": { en: "of", kn: "-" },
+        "desc_meh": { en: "We cordially invite you to the<br>Mehendi Ceremony of our beloved Sharanya", kn: "ನಮ್ಮ ಪ್ರೀತಿಯ ಶರಣ್ಯಳ ಮೆಹಂದಿ ಶಾಸ್ತ್ರಕ್ಕೆ<br>ನಿಮ್ಮೆಲ್ಲರಿಗೂ ಆದರದ ಸ್ವಾಗತ" },
+        "desc_wed_1": { en: "With joy in our hearts, we invite you to the", kn: "ನಮ್ಮ ಪ್ರೀತಿಯ ಮಕ್ಕಳ ವಿವಾಹ ಮಹೋತ್ಸವಕ್ಕೆ ನಿಮ್ಮೆಲ್ಲರಿಗೂ ಆದರದ ಸ್ವಾಗತ" },
+        "desc_rec": { en: "cordially invite you to join the occasion of<br>our <strong style='color:white;'>Wedding Reception</strong>", kn: "ನಮ್ಮ ವಿವಾಹದ ಆರತಕ್ಷತೆ ಸಮಾರಂಭಕ್ಕೆ<br><strong style='color:white;'>ತಮ್ಮೆಲ್ಲರಿಗೂ ಆದರದ ಸ್ವಾಗತ</strong>" },
+        "may": { en: "May", kn: "ಮೇ" },
+        "thursday": { en: "Thursday", kn: "ಗುರುವಾರ" },
+        "th": { en: "th", kn: "ನೇ" },
+        "lbl_date": { en: "Date", kn: "ದಿನಾಂಕ" },
+        "val_date_meh": { en: "Tuesday, May 12th, 2026", kn: "ಮಂಗಳವಾರ, ಮೇ 12, 2026" },
+        "val_date_wed": { en: "Thursday, May 14th, 2026", kn: "ಗುರುವಾರ, ಮೇ 14, 2026" },
+        "lbl_time": { en: "Time", kn: "ಸಮಯ" },
+        "val_time_meh": { en: "7:00 PM Onwards", kn: "ಸಂಜೆ 7:00 ರಿಂದ" },
+        "val_time_rec": { en: "7:00 PM Onwards", kn: "ಸಂಜೆ 7:00 ರಿಂದ" },
+        "lbl_muhurta": { en: "Muhurta Time", kn: "ಮುಹೂರ್ತ" },
+        "val_muhurta": { en: "10:51 AM (Auspicious Muhurta)", kn: "ಬೆಳಿಗ್ಗೆ 10:51 ಕ್ಕೆ (ಶುಭ ಮುಹೂರ್ತ)" },
+        "lbl_venue": { en: "Venue", kn: "ಸ್ಥಳ" },
+        "lbl_dress": { en: "Dress Code", kn: "ಉಡುಗೆ" },
+        "val_dress_meh": { en: "Ethnic / Traditional Wear", kn: "ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ" },
+        "val_dress_wed": { en: "Traditional / Saree / Sherwani", kn: "ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಗೆ" },
+        "val_dress_rec": { en: "Formal / Traditional / Semi-formal", kn: "ಸಾಂಪ್ರದಾಯಿಕ / ಔಪಚಾರಿಕ ಉಡುಗೆ" },
+        "lbl_cele": { en: "Celebrations", kn: "ಕಾರ್ಯಕ್ರಮಗಳು" },
+        "val_cele_meh": { en: "Music · Dance · Henna · Dinner", kn: "ಸಂಗೀತ · ನೃತ್ಯ · ಮೆಹಂದಿ · ಭೋಜನ" },
+        "val_cele_rec": { en: "Grand Dinner · Music · Dance", kn: "ವಿಶೇಷ ಭೋಜನ · ಸಂಗೀತ · ನೃತ್ಯ" },
+        "lbl_ceremony": { en: "Ceremony", kn: "ಶಾಸ್ತ್ರ" },
+        "val_ceremony_wed": { en: "Traditional Hindu Wedding Rituals", kn: "ಸಾಂಪ್ರದಾಯಿಕ ಹಿಂದೂ ವಿವಾಹ ಶಾಸ್ತ್ರಗಳು" },
+        "btn_map": { en: "View on Google Maps", kn: "ಗೂಗಲ್ ಮ್ಯಾಪ್‌ನಲ್ಲಿ ವೀಕ್ಷಿಸಿ" },
+        "btn_dir": { en: "Directions", kn: "ದಾರಿಯ ನಕ್ಷೆ" },
+        "rsvp_title": { en: "Join Our Celebration", kn: "ನಮ್ಮ ಸಂಭ್ರಮದಲ್ಲಿ ಭಾಗಿಯಾಗಿ" },
+        "rsvp_sub": { en: "Your presence will make our joy complete", kn: "ನಿಮ್ಮ ಉಪಸ್ಥಿತಿಯೇ ನಮಗೆ ಆಶೀರ್ವಾದ" },
+        "rsvp_card_1_title": { en: "Mehendi Venue", kn: "ಮೆಹಂದಿ ಸ್ಥಳ" },
+        "rsvp_card_2_title": { en: "Wedding Venue", kn: "ವಿವಾಹ ಸ್ಥಳ" },
+        "rsvp_card_3_title": { en: "Reception Venue", kn: "ಆರತಕ್ಷತೆ ಸ್ಥಳ" },
+        "rsvp_enq": { en: "📞 For RSVP & Enquiries", kn: "📞 ಹೆಚ್ಚಿನ ಮಾಹಿತಿಗಾಗಿ ಸಂಪರ್ಕಿಸಿ" },
+        "bride_fam": { en: "Bride's Family", kn: "ವಧುವಿನ ಕುಟುಂಬ" },
+        "fam_1": { en: "Chandrashekhar Saliyan", kn: "ಚಂದ್ರಶೇಖರ್ ಸಾಲಿಯಾನ್" },
+        "fam_2": { en: "Harini Saliyan", kn: "ಹರಿಣೀ ಸಾಲಿಯಾನ್" },
+        "with_love": { en: "With Love & Blessings", kn: "ಪ್ರೀತಿ ಮತ್ತು ಆಶೀರ್ವಾದಗಳೊಂದಿಗೆ" },
+        "btn_wa": { en: "Share on WhatsApp", kn: "ವಾಟ್ಸಾಪ್‌ನಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳಿ" },
+        "btn_link": { en: "Copy Link", kn: "ಲಿಂಕ್ ಕಾಪಿ ಮಾಡಿ" },
+        "footer_msg": { en: "May your presence bless this union", kn: "ನಿಮ್ಮ ಉಪಸ್ಥಿತಿಯೇ ನಮಗೆ ಆಶೀರ್ವಾದ" },
+        "cd_days": { en: "days", kn: "ದಿನ" },
+        "cd_hours": { en: "hours", kn: "ಗಂಟೆ" },
+        "cd_mins": { en: "mins", kn: "ನಿಮಿಷ" },
+        "cd_secs": { en: "secs", kn: "ಸೆಕೆಂಡ್" }
+      };
+
+      let currentLang = 'en';
+      const langBtn = document.getElementById('langBtn');
+
+      function updateLanguage() {
+        if (currentLang === 'kn') {
+          document.body.classList.add('lang-kn');
+          langBtn.innerHTML = '<span>English</span>';
+        } else {
+          document.body.classList.remove('lang-kn');
+          langBtn.innerHTML = '<span>ಕನ್ನಡ</span>';
+        }
+
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (i18n[key] && i18n[key][currentLang]) {
+            el.textContent = i18n[key][currentLang];
+          }
+        });
+
+        document.querySelectorAll('[data-i18n-html]').forEach(el => {
+          const key = el.getAttribute('data-i18n-html');
+          if (i18n[key] && i18n[key][currentLang]) {
+            el.innerHTML = i18n[key][currentLang];
+          }
+        });
+
+        document.querySelectorAll('[data-i18n-attr]').forEach(el => {
+          const key = el.getAttribute('data-i18n-attr');
+          if (i18n[key] && i18n[key][currentLang]) {
+            el.setAttribute('data-label', i18n[key][currentLang]);
+          }
+        });
+
+        initCountdown(document.getElementById('heroCountdown'), wedDate);
+        initCountdown(document.getElementById('mehCountdown'), mehDate);
+        initCountdown(document.getElementById('wedCountdown'), wedDate);
+        initCountdown(document.getElementById('recCountdown'), recDate);
+      }
+
+      langBtn.addEventListener('click', () => {
+        currentLang = currentLang === 'en' ? 'kn' : 'en';
+        updateLanguage();
+      });
+
+      /* ── INITIAL LOADER ── */
+      setTimeout(() => {
+        document.getElementById('loader').classList.add('hidden');
+      }, 1000);
+
+      /* ── DOOR OPENING LOGIC, PARALLAX & AUDIO INIT ── */
+      const doorOverlay = document.getElementById('doorOverlay');
+      const doorLeft = document.getElementById('doorLeft');
+      const doorRight = document.getElementById('doorRight');
+      const doorLock = document.getElementById('doorLock');
+      
+      const audioEl = document.getElementById('weddingAudio');
+      const musicBtn = document.getElementById('musicBtn');
+      const menuBar = document.getElementById('menuBar');
+      const navDotsContainer = document.getElementById('navDots');
+      const mobileNav = document.getElementById('mobileNav');
+      let isPlaying = false;
+
+      doorLock.addEventListener('click', () => {
+        doorLock.classList.add('hidden');
+        doorOverlay.classList.add('opening');
+        
+        audioEl.play().catch(e => console.log('Audio error.', e));
+        isPlaying = true;
+        musicBtn.classList.add('playing');
+
+        setTimeout(() => {
+          launchConfetti();
+          initPetals();
+          
+          musicBtn.classList.add('visible');
+          menuBar.classList.add('visible');
+          navDotsContainer.classList.add('visible');
+          mobileNav.classList.add('visible');
+          langBtn.classList.add('visible');
+
+          document.querySelectorAll('#hero .reveal, #hero .reveal-left, #hero .reveal-right, #hero .reveal-scale, #hero .ornament').forEach(el => {
+            el.classList.add('visible');
+          });
+        }, 600);
+
+        setTimeout(() => {
+          doorOverlay.style.display = 'none';
+        }, 2500);
+      });
+
+      /* ── MUSIC TOGGLE BUTTON ── */
+      musicBtn.addEventListener('click', () => {
+        if (isPlaying) {
+          audioEl.pause();
+          musicBtn.classList.remove('playing');
+        } else {
+          audioEl.play();
+          musicBtn.classList.add('playing');
+        }
+        isPlaying = !isPlaying;
+      });
+
+      /* ── CONFETTI ── */
+      function launchConfetti() {
+        const colors = ['#D4AF37', '#FF6B00', '#F5D060', '#FFB347', '#FF4500', '#FF69B4'];
+        const count = isMobile ? 25 : 70;
+        const frag = document.createDocumentFragment();
+        for (let i = 0; i < count; i++) {
+          const piece = document.createElement('div'); piece.className = 'confetti-piece';
+          piece.style.cssText = `left:${Math.random() * 100}%;background:${colors[i % colors.length]};width:${5 + Math.random() * 6}px;height:${9 + Math.random() * 9}px;border-radius:${Math.random() > .5 ? '50%' : '2px'};--dur:${2 + Math.random() * 2.5}s;--delay:${Math.random() * 0.5}s;--rot:${360 + Math.random() * 360}deg;`;
+          frag.appendChild(piece);
+        }
+        document.body.appendChild(frag);
+        setTimeout(() => document.querySelectorAll('.confetti-piece').forEach(el => el.remove()), 5000);
+      }
+
+      /* ── TOUCH RIPPLE ── */
+      if (isMobile) {
+        document.addEventListener('touchstart', e => {
+          const t = e.touches[0];
+          const r = document.createElement('div'); r.className = 'touch-ripple';
+          r.style.cssText = `left:${t.clientX - 20}px;top:${t.clientY - 20}px;width:40px;height:40px;position:fixed;z-index:99999;`;
+          document.body.appendChild(r); setTimeout(() => r.remove(), 600);
+        }, { passive: true });
+      }
+
+      /* ── DESKTOP CURSOR & EFFECTS ── */
+      if (!isMobile) {
+        const cursorRing = document.getElementById('cursorRing');
+        const cursorDot = document.getElementById('cursorDot');
+        let mouseX = 0, mouseY = 0, ringX = 0, ringY = 0;
+
+        document.addEventListener('mousemove', e => {
+          mouseX = e.clientX; mouseY = e.clientY;
+          cursorDot.style.transform = `translate(calc(${mouseX}px - 50%), calc(${mouseY}px - 50%))`;
+          
+          const sec = e.target.closest('.section,#rsvp,#timelineSection');
+          if (sec) {
+            const sp = sec.querySelector('.section-spotlight');
+            if (sp) {
+              const r = sec.getBoundingClientRect();
+              sp.style.background = `radial-gradient(300px circle at ${e.clientX - r.left}px ${e.clientY - r.top}px,rgba(212,175,55,.08),transparent)`;
+            }
+          }
+        });
+
+        (function animateCursor() {
+          ringX += (mouseX - ringX) * .15; ringY += (mouseY - ringY) * .15;
+          cursorRing.style.transform = `translate(calc(${ringX}px - 50%), calc(${ringY}px - 50%))`;
+          requestAnimationFrame(animateCursor);
+        })();
+
+        document.querySelectorAll('a,button,.nav-dot,.hero-event-pill,.detail-card,.rsvp-card,.contact-card,.action-btn,.map-placeholder,.music-btn,.door-lock-circle,.lang-switcher-btn').forEach(el => {
+          el.addEventListener('mouseenter', () => cursorRing.classList.add('hover'));
+          el.addEventListener('mouseleave', () => cursorRing.classList.remove('hover'));
+        });
+
+        document.addEventListener('click', e => {
+          for (let i = 0; i < 8; i++) {
+            const s = document.createElement('div'); s.className = 'sparkle';
+            const angle = (i / 8) * 360; const dist = 25 + Math.random() * 40;
+            s.style.cssText = `left:${e.clientX}px;top:${e.clientY}px;--sx:${Math.cos(angle * Math.PI / 180) * dist}px;--sy:${Math.sin(angle * Math.PI / 180) * dist}px`;
+            document.body.appendChild(s); setTimeout(() => s.remove(), 600);
+          }
+        });
+
+        document.querySelectorAll('[data-tilt]').forEach(card => {
+          card.addEventListener('mousemove', e => {
+            const rect = card.getBoundingClientRect();
+            const x = (e.clientX - rect.left) / rect.width - .5;
+            const y = (e.clientY - rect.top) / rect.height - .5;
+            card.style.transform = `perspective(800px) rotateX(${-y * 10}deg) rotateY(${x * 10}deg) translateY(-8px)`;
+            const shine = card.querySelector('.card-shine');
+            if (shine) { const sx = (e.clientX - rect.left) / rect.width * 100; shine.style.background = `linear-gradient(105deg,transparent ${sx - 20}%,rgba(255,255,255,.2) ${sx}%,transparent ${sx + 25}%)`; }
+          });
+          card.addEventListener('mouseleave', () => { card.style.transform = ''; });
+        });
+      }
+
+      /* ── FLOATING PETALS ── */
+      function initPetals() {
+        const canvas = document.getElementById('petalsCanvas');
+        const emojis = ['🌸', '🌹', '🪷', '🌻', '✿', '❁', '🌼', '💮'];
+        const count = isMobile ? 6 : 16;
+        for (let i = 0; i < count; i++) {
+          const p = document.createElement('div'); p.className = 'petal-item';
+          p.textContent = emojis[i % emojis.length];
+          p.style.cssText = `left:${Math.random() * 100}%;top:-30px;animation-duration:${10 + Math.random() * 15}s;animation-delay:${Math.random() * 10}s;font-size:${isMobile ? '12' : '15'}px;opacity:${.2 + Math.random() * .4};`;
+          canvas.appendChild(p);
+        }
+      }
+
+      /* ── SCROLL NAVIGATION ── */
+      function scrollToSection(id) {
+        const el = document.getElementById(id);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      const navDots = document.querySelectorAll('.nav-dot');
+      const mobileNavItems = document.querySelectorAll('.mobile-nav-item');
+      const sections = ['hero', 'mehendi', 'wedding', 'reception', 'rsvp'];
+
+      navDots.forEach(d => d.addEventListener('click', () => scrollToSection(d.dataset.target)));
+      mobileNavItems.forEach(i => i.addEventListener('click', () => scrollToSection(i.dataset.target)));
+      document.querySelectorAll('.hero-event-pill').forEach(p => p.addEventListener('click', () => scrollToSection(p.dataset.target)));
+      document.querySelectorAll('.menu-links a').forEach(l => l.addEventListener('click', e => { e.preventDefault(); scrollToSection(l.getAttribute('href').slice(1)); }));
+
+      /* ── HARDWARE ACCELERATED PARALLAX & SCROLL LOGIC ── */
+      const scrollProgress = document.getElementById('scrollProgress');
+      const timelineEl = document.getElementById('timeline');
+      const timelineProg = document.getElementById('timelineProgress');
+      const timelineDots = document.querySelectorAll('.timeline-dot');
+      
+      const heroMandala = document.getElementById('heroMandala');
+      const heroContent = document.getElementById('heroContent');
+
+      let sectionTops = [];
+      function cacheTops() { sectionTops = sections.map(id => { const el = document.getElementById(id); return el ? el.offsetTop : 0; }); }
+      window.addEventListener('load', cacheTops);
+      window.addEventListener('resize', cacheTops, { passive: true });
+
+      let rafPending = false;
+      window.addEventListener('scroll', () => { if (!rafPending) { rafPending = true; requestAnimationFrame(onScroll); } }, { passive: true });
+
+      function onScroll() {
+        rafPending = false;
+        const sy = window.scrollY;
+        
+        menuBar.classList.toggle('scrolled', sy > 50);
+
+        const maxS = document.body.scrollHeight - window.innerHeight;
+        scrollProgress.style.width = (maxS > 0 ? sy / maxS * 100 : 0) + '%';
+
+        if (sy < window.innerHeight) {
+          if(heroMandala) heroMandala.style.transform = `translate(-50%, -50%) rotate(${sy * 0.05}deg) scale(${1 + sy * 0.0005})`;
+          if(heroContent) heroContent.style.transform = `translateY(${sy * 0.3}px)`;
+        }
+
+        for (let i = sections.length - 1; i >= 0; i--) {
+          if (sy >= sectionTops[i] - window.innerHeight * 0.4) {
+            navDots.forEach(d => d.classList.remove('active')); navDots[i]?.classList.add('active');
+            mobileNavItems.forEach(d => d.classList.remove('active')); mobileNavItems[i]?.classList.add('active');
+            break;
+          }
+        }
+
+        if (timelineEl && timelineProg) {
+          const tr = timelineEl.getBoundingClientRect();
+          if (tr.bottom > 0 && tr.top < window.innerHeight) {
+            const prog = Math.max(0, Math.min(1, (window.innerHeight - tr.top) / (tr.height + window.innerHeight * .3)));
+            timelineProg.style.height = (prog * 100) + '%';
+            timelineDots.forEach((d, i) => { if (prog > (i + .4) / 3) d.classList.add('active'); });
+          }
+        }
+      }
+
+      /* ── SCROLL REVEAL OBSERVER ── */
+      const revealObs = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            revealObs.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+
+      document.querySelectorAll('.section:not(#hero) .reveal, .section:not(#hero) .reveal-left, .section:not(#hero) .reveal-right, .section:not(#hero) .reveal-scale, .section:not(#hero) .reveal-fade, #timelineSection .reveal, #timelineSection .reveal-left, #timelineSection .reveal-right, #rsvp .reveal').forEach(el => revealObs.observe(el));
+
+      /* ── COUNTDOWN ── */
+      const mehDate = new Date('2026-05-12T19:00:00+05:30');
+      const wedDate = new Date('2026-05-14T10:51:00+05:30');
+      const recDate = new Date('2026-05-14T19:00:00+05:30');
+
+      function getCountdown(target) {
+        const diff = target - Date.now();
+        if (diff <= 0) return { days: 0, hours: 0, minutes: 0, seconds: 0 };
+        return { days: Math.floor(diff / 86400000), hours: Math.floor(diff % 86400000 / 3600000), minutes: Math.floor(diff % 3600000 / 60000), seconds: Math.floor(diff % 60000 / 1000) };
+      }
+
+      function initCountdown(el, date) {
+        if (!el) return;
+        const labels = [
+          i18n.cd_days[currentLang] || 'days', 
+          i18n.cd_hours[currentLang] || 'hours', 
+          i18n.cd_mins[currentLang] || 'mins', 
+          i18n.cd_secs[currentLang] || 'secs'
+        ];
+        el.innerHTML = labels.map(lbl => `<div class="countdown-item"><div class="flip-tile"><div class="flip-tile-inner"><span class="flip-number">00</span></div></div><div class="countdown-label">${lbl}</div></div>`).join('');
+        const spans = el.querySelectorAll('.flip-number');
+        let prev = ['', '', '', ''];
+        
+        if (el._countdownInterval) clearInterval(el._countdownInterval);
+        
+        function tick() {
+          const t = getCountdown(date);
+          [t.days, t.hours, t.minutes, t.seconds].forEach((v, i) => {
+            const s = String(v).padStart(2, '0'); if (s !== prev[i]) { spans[i].textContent = s; prev[i] = s; }
+          });
+        }
+        tick(); 
+        el._countdownInterval = setInterval(tick, 1000);
+      }
+
+      initCountdown(document.getElementById('heroCountdown'), wedDate);
+      initCountdown(document.getElementById('mehCountdown'), mehDate);
+      initCountdown(document.getElementById('wedCountdown'), wedDate);
+      initCountdown(document.getElementById('recCountdown'), recDate);
+
+      /* ── COPY LINK ── */
+      window.copyInviteLink = function () {
+        const btn = document.getElementById('copyLinkBtn');
+        const originalText = btn.innerHTML;
+        const setDone = () => { 
+          btn.textContent = currentLang === 'kn' ? '✅ ಕಾಪಿ ಆಗಿದೆ!' : '✅ Copied!'; 
+          setTimeout(() => { btn.innerHTML = originalText; }, 2000); 
+        };
+        if (navigator.clipboard) { navigator.clipboard.writeText(window.location.href).then(setDone).catch(setDone); }
+        else { const ta = Object.assign(document.createElement('textarea'), { value: window.location.href }); document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); setDone(); }
+      };
+
+    })();
+  </script>
+</body>
+
+</html>
